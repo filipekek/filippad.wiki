@@ -6,7 +6,7 @@
 
 * Get the year and the quarter from a datecode: `to_year_quarter`
 
-* Get the year and the quarter from a string: `year_quarter_from_string`
+* Get the year and the quarter from a string: `get_year_quarter_from_string`
 
 * Create a datecode from a string: `from_string`
 
