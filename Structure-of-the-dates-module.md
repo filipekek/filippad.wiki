@@ -16,9 +16,7 @@
 
 ```python
 
-
 def from_year_quarter(year: int, quarter: int) -> int:
-
 
 ```
 
