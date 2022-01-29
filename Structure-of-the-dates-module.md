@@ -1,4 +1,5 @@
 
+# Contents
 
 * Create a datecode from a year and a quarter: `from_year_quarter`
 
@@ -10,6 +11,8 @@
 
 * Create a datecode from a string: `from_string`
 
+
+# Interface
 
 ```python
 
