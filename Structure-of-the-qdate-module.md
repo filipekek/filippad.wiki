@@ -15,9 +15,13 @@
 # Interface
 
 ```python
+"""
+Documentation of the module
+"""
+
 def from_year_quarter(year: int, quarter: int) -> int:
     """
-    Documentation
+    Documentation of the function
     """
 
 def to_string(datecode: int) -> str:
