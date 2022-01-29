@@ -10,3 +10,12 @@
 
 * Create a datecode from a string: `from_string`
 
+
+```python
+
+
+def from_year_quarter(year: int, quarter: int) -> int
+
+
+```
+
