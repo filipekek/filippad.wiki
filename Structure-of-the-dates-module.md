@@ -1,12 +1,12 @@
 
 
-* Create a datecode from a year and a quarter
+* Create a datecode from a year and a quarter: `from_year_quarter`
 
-* Create a string from a datecode
+* Create a string from a datecode: `to_string`
 
-* Get the year and the quarter from a datecode
+* Get the year and the quarter from a datecode: `to_year_quarter`
 
-* Get the year and the quarter from a string
+* Get the year and the quarter from a string:
 
 * Create a datecode from a string
 
