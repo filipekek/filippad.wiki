@@ -17,7 +17,7 @@
 ```python
 
 
-def from_year_quarter(year: int, quarter: int) -> int
+def from_year_quarter(year: int, quarter: int) -> int:
 
 
 ```
